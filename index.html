@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spice Viet Restaurant — Set Menus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #FDFAF4;
+  --gold: #A8770A;
+  --charcoal: #2A2520;
+  --mid: #6B6258;
+  --soft: #A09488;
+  --border: rgba(168,119,10,0.18);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--cream); color: var(--charcoal); font-family: var(--font-body); font-size: 14px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+
+.hero { background: #F9F4EE; padding: 48px 24px 36px; text-align: center; }
+.hero img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto 8px; }
+.hero-subtitle { font-family: var(--font-display); font-size: clamp(18px, 2.8vw, 26px); color: #4A3728; }
+.hero-divider { width: 48px; height: 1px; background: var(--gold); margin: 20px auto; opacity: .5; }
+.hero-title { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.hero-hint { margin-top: 6px; color: var(--mid); }
+
+.places { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1100px; margin: 0 auto; padding: 40px 24px 56px; }
+.place { display: block; text-decoration: none; color: inherit; background: #fff; border: 0.5px solid var(--border); border-radius: 6px; overflow: hidden; transition: transform .25s, box-shadow .25s; }
+.place:hover, .place:focus-visible { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(42,37,32,.12); }
+.place:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.place-photo { aspect-ratio: 4 / 3; overflow: hidden; }
+.place-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s; }
+.place:hover .place-photo img { transform: scale(1.04); }
+.place-body { padding: 22px 24px 26px; text-align: center; }
+.place-city { font-family: var(--font-display); font-size: 32px; font-weight: 600; line-height: 1.1; }
+.place-vi { font-family: var(--font-display); font-style: italic; font-size: 17px; color: var(--mid); margin-top: 6px; }
+.place-en { font-size: 12px; color: var(--soft); }
+.place-cta { display: inline-block; margin-top: 16px; padding: 8px 22px; border: 1px solid var(--gold); border-radius: 999px; color: var(--gold); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 500; transition: background .25s, color .25s; }
+.place:hover .place-cta { background: var(--gold); color: #fff; }
+
+.footer { background: var(--charcoal); color: rgba(255,255,255,.55); text-align: center; padding: 32px 24px; font-size: 12px; }
+.footer b { color: #D4A843; letter-spacing: .16em; font-weight: 500; }
+.footer a { color: inherit; }
+
+@media (max-width: 720px) {
+  .places { grid-template-columns: 1fr; padding-top: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .place, .place-photo img { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/logo.png" alt="Spice Viet">
+  <div class="hero-subtitle">Authentic Vietnamese Cuisine</div>
+  <div class="hero-divider"></div>
+  <h1 class="hero-title">Set Menus</h1>
+  <p class="hero-hint">Chọn nhà hàng để xem menu · Choose a restaurant</p>
+</header>
+
+<main class="places">
+  <a class="place" href="spice-viet-hoi-an-menu.html">
+    <div class="place-photo"><img src="img/hoi-an.jpg" alt="Spice Viet Hội An lúc hoàng hôn"></div>
+    <div class="place-body">
+      <h2 class="place-city">Hội An</h2>
+      <div class="place-vi">Bốn trăm năm giao thoa trên một bàn ăn</div>
+      <div class="place-en">Four centuries of confluence · on a single table</div>
+      <span class="place-cta">Xem menu · View menu</span>
+    </div>
+  </a>
+  <a class="place" href="spice-viet-hue-menu.html">
+    <div class="place-photo"><img src="img/hue.jpg" alt="Không gian nhà hàng Spice Viet Huế"></div>
+    <div class="place-body">
+      <h2 class="place-city">Huế</h2>
+      <div class="place-vi">Không chỉ là bữa ăn mà còn là sự trải nghiệm</div>
+      <div class="place-en">A cultural dining journey · More than a meal</div>
+      <span class="place-cta">Xem menu · View menu</span>
+    </div>
+  </a>
+</main>
+
+<footer class="footer">
+  <b>SPICE VIET RESTAURANT</b><br>
+  Đặt bàn · Reservations: <a href="tel:+84909799342">0909 799 342</a> · <a href="mailto:sales@emmhotels.com">sales@emmhotels.com</a>
+</footer>
+
+</body>
+</html>
